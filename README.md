@@ -73,7 +73,12 @@ The full format is in [SPEC.md](SPEC.md). A blank file to start from is in [temp
 
 ## Make a VOICE.md from your own writing
 
-A skill that reads 5 to 10 things you wrote and turns them into your own VOICE.md is on the way in [skills/voice-md](skills/voice-md).
+The [voice-md skill](skills/voice-md) reads 5 to 10 things you wrote and turns them into your own VOICE.md. It measures your sentence length, paragraph length, openings, endings and formatting habits, and lists the AI-sounding words you never use, so the rules come from your writing, not from a template.
+
+1. Copy `skills/voice-md` to `.claude/skills/` in your project or to `~/.claude/skills/`.
+2. In Claude Code, ask: `Make a VOICE.md from my writing.` and paste or attach your pieces.
+
+Install steps and an example run are in [skills/voice-md/README.md](skills/voice-md/README.md).
 
 ## Rules for this collection
 
