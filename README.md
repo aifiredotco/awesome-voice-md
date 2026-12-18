@@ -32,7 +32,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 ## Voices
 
 <!-- VOICES:START -->
-**37 voices** ready to use.
+**38 voices** ready to use.
 
 ### English
 
@@ -57,6 +57,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 | [Meeting recap email](voices/meeting-recap-email/VOICE.md) | meeting follow-up, client email, cross-team email | Decisions, owners and dates from a meeting, sent within a day so everyone can confirm them. |
 | [Monthly investor update](voices/investor-update/VOICE.md) | investor email, adviser update, monthly founder report | A founder's monthly email to investors: same metrics in the same order, bad numbers first-hand, clear asks. |
 | [Newsletter essay](voices/newsletter-essay/VOICE.md) | newsletter essay, subscriber letter, long-form post | A personal 800 to 1,500 word essay for subscribers, built around one argument and its best objection. |
+| [Nonprofit donation email](voices/fundraising-email/VOICE.md) | donation appeal, year-end appeal, donor email | A small nonprofit's donation ask: one need, one person, plain amounts, no guilt, no false deadline. |
 | [Online course lesson](voices/course-lesson/VOICE.md) | online course, self-paced lesson, training module | One written lesson with one idea, a worked example, an exercise and a self-check. |
 | [Plain help docs](voices/plain-help-docs/VOICE.md) | help center, how-to article, support guide | Numbered, one-action-per-step help pages for people who are not technical. |
 | [Plain press release](voices/press-release/VOICE.md) | press release, news release, company news page | A news release a reporter can judge in 10 seconds: who did what, with a number, then proof. |
