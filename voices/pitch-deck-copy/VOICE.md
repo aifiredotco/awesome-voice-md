@@ -96,6 +96,12 @@ Note: [One line to say out loud. Under 25 words.]
 
 **After**
 
+> SLIDE 1: Cover
+> Headline: Nettlebrook helps clinics fill booked visits, so they keep revenue.
+> - 64 clinics paid us in November. (source: billing records, November 30, 2026)
+> - Contact: founders@nettlebrook.example, December 18, 2026. (source: our one-page summary)
+> Note: Say we are raising $1.1 million and ask for replies by January 31, 2027.
+>
 > SLIDE 2: Problem
 > Headline: Physical therapy clinics lose 14% of booked visits to no-shows.
 > - A 90-visit clinic loses $69,300 a year. (est.)
@@ -103,12 +109,73 @@ Note: [One line to say out loud. Under 25 words.]
 > - 39 of 52 contact patients once at most. (source: same survey)
 > Note: Say that $69,300 is 90 x 14% x $110 x 50 weeks for one clinic size, not an average across all clinics.
 >
+> SLIDE 3: Who has it
+> Headline: Independent clinics with about 90 weekly visits feel this most.
+> - 38,000 independent US clinics. (est.: state license records, October 2026)
+> - 52 surveyed clinics came from 400 cold emails. (source: our outreach log, August 2026)
+> Note: Say we started with independent owners because they decide alone and can buy in one call.
+>
+> SLIDE 4: Solution
+> Headline: Nettlebrook texts patients and refills cancelled slots.
+> - No-shows fell from 14% to 9% at 64 clinics. (source: scheduling data, November 2026)
+> - That recovers $24,750 a year per 90-visit clinic. (est.)
+> - Return is 8.6 times the $2,880 price. (est.)
+> Note: Say $24,750 is 90 x 5% x $110 x 50 weeks, the same clinic size as slide 2.
+>
+> SLIDE 5: How it works
+> Headline: Setup takes 20 minutes, then needs no front-desk work.
+> - Connect the calendar in 20 minutes. (est.)
+> - Send 2 texts, at 48 and 4 hours. (source: product settings)
+> - Offer cancelled slots to the waitlist; 41% fill in a day. (est.)
+> Note: Say the 20 minutes is the median of 64 setups, and the 41% is cancelled slots filled within 24 hours at 20 clinics.
+>
+> SLIDE 6: Traction
+> Headline: 64 clinics paid us $15,360 in November.
+> - $15,360 is 64 x $240. (source: billing records, November 30, 2026)
+> - Churn was 3.2%: 2 of 62 clinics cancelled. (source: billing records)
+> - 0 clinics have paid 12 months. (source: billing records)
+> Note: Say churn is November only, and the first clinic paid in March 2026; 4 new clinics joined, taking 62 to 64.
+>
+> SLIDE 7: Business model
+> Headline: Winning a clinic costs $950 and repays in 5 months.
+> - $240 a month, paid by the owner. (source: price list)
+> - $3,800 over 4 new clinics is $950 each. (source: November ledger)
+> - Payback is 4.9 months at an 80% margin. (est.)
+> Note: Say payback is $950 / ($240 x 80%), the margin is our estimate, and 4 clinics is a small sample.
+>
 > SLIDE 8: Market
 > Headline: Independent clinics could pay Nettlebrook $109.4 million a year.
 > - 38,000 independent US clinics. (est.: state license records, October 2026)
 > - x $2,880 a year ($240 a month). (source: our average price)
 > - = $109.4 million a year if every clinic bought. (est.)
 > Note: The count comes from licensing lists, so some clinics are double-counted; we think the error is under 10%.
+>
+> SLIDE 9: Competition
+> Headline: Clinics pick us over calls and plain reminders.
+> - Manual calls: 39 of 52 clinics call once at most. (source: survey)
+> - Generic reminders: 11 of 64 clinics switched. (source: setup forms)
+> - Doing nothing: 14% of visits lost. (source: survey)
+> Note: Say reminders alone do not refill a cancelled slot, and that is why the 11 clinics switched.
+>
+> SLIDE 10: Team
+> Headline: Three founders cover clinics, software and sales, but no clinician.
+> - CEO: ran scheduling for 14 clinics, 6 years. (source: references)
+> - CTO: built reminders sending 2 million texts yearly. (source: logs)
+> - Sales: closed 40 clinic accounts before. (source: CRM)
+> Note: Say we plan to hire a licensed physical therapist by April 2027 and have no one in that seat today.
+>
+> SLIDE 11: Ask
+> Headline: $1.1 million takes us to 400 clinics in 18 months.
+> - Engineering: $605,000 (55%). (est.: 4 hires)
+> - Sales: $330,000 (30%) adds 336 clinics at $950 each. (est.)
+> - Operations: $165,000 (15%). (est.: support and billing)
+> Note: Runway is $1.1 million divided by $55,000 monthly burn, 20 months. Please reply by January 31, 2027.
+>
+> SLIDE 12: Risks
+> Headline: Two assumptions are unproven: yearly retention and the 5-month payback.
+> - No clinic has paid 12 months; first renewals fall in March 2027. (source: billing records)
+> - $950 rests on 4 new clinics; we re-measure on 20 by February 2027. (est.)
+> Note: Say we pause sales spend if monthly churn passes 5% or the cost to win a clinic passes $1,500.
 
 ## 7. Prompts for your agent
 
