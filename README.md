@@ -32,7 +32,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 ## Voices
 
 <!-- VOICES:START -->
-**44 voices** ready to use.
+**45 voices** ready to use.
 
 ### English
 
@@ -42,6 +42,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 | [App store listing](voices/app-store-description/VOICE.md) | app store, google play, mobile app listing | A store page that says what the app does in three lines and states the price and cancel steps plainly. |
 | [B2B outreach email](voices/b2b-outreach-email/VOICE.md) | cold outreach, first-touch email, sales development | A first cold email to one named person, asking for a short call, with no price and one follow-up. |
 | [Changelog and release notes](voices/changelog/VOICE.md) | release notes, changelog, in-app what's new | Dated lists of small product changes, one line each, grouped by type, past tense. |
+| [Community guidelines](voices/community-guidelines/VOICE.md) | community rules page, pinned welcome post, forum rules, paid membership rules | Specific, checkable rules with a stated consequence, for members who read them once. |
 | [Community post (Reddit, forums)](voices/reddit-post/VOICE.md) | Reddit, forum post, online community, Hacker News, Discord | Plain text posts for communities that dislike marketing: a result, a question, specifics. |
 | [Comparison article (X vs Y)](voices/comparison-post/VOICE.md) | blog post, buyer's guide, tool review | Compares two or three tools so a reader can pick one in a minute, with dated prices and tested claims. |
 | [Cover letter](voices/cover-letter/VOICE.md) | cover letter, job application email, application follow-up | Short US application letters that match two job requirements to two checkable results. |
