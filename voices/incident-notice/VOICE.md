@@ -110,28 +110,30 @@ Last updated [time] ET. Next update by [time] ET.
 
 **After**
 
+> Subject: Fixed: duplicate card charges, January 14
+>
+> Hi Maya,
+>
 > # Fixed: duplicate card charges on January 14
 > Last updated 4:50 p.m. ET. This is the final update.
 >
 > ## Timeline (all times ET, Thursday, January 14, 2027)
-> - 9:12 a.m. Investigating - A customer reported two charges for one invoice. We are checking billing records. Next update by 10:30 a.m.
-> - 10:20 a.m. Identified - The 9:00 a.m. billing job restarted and charged some customers a second time. We don't know yet how many.
-> - 11:05 a.m. Identified - We stopped the job. No new duplicate charges after this time.
-> - 1:30 p.m. Identified - We started refunds for every duplicate charge.
+> - 9:12 a.m. Investigating - A customer reported two charges for one invoice.
+> - 11:05 a.m. Identified - We stopped the billing job. No new duplicate charges after this time.
 > - 4:50 p.m. Fixed - All 1,412 refunds are issued. We compared each one with payment records.
 >
 > ## What happened
-> At 8:50 a.m. we started a server update during the billing window. The billing job restarted partway through and began again from the first customer instead of the next one. It ran from 9:05 to 11:05 a.m.
+> At 8:50 a.m. we ran a server update during the billing window. The billing job restarted and charged customers again from 9:05 to 11:05 a.m.
 >
 > ## Who was affected
 > 1,412 of the 8,960 customers billed that morning (15.8%) were charged twice, $41,276 in total. Invoices, saved cards and account settings were not changed.
 >
 > ## What you need to do
-> Nothing. Your refund is on its way. Banks can take up to 10 business days, so it will appear by Monday, February 1, 2027.
+> Nothing. Your refund is on its way and will appear by Monday, February 1, 2027.
 >
 > ## What we're changing so it doesn't happen again
 > - Block a second charge for the same invoice - done by Friday, January 22, 2027.
-> - Stop all server updates between 8:00 and 11:00 a.m. on billing days - in effect from Friday, January 15, 2027.
+> - Stop server updates from 8:00 to 11:00 a.m. on billing days - in effect from Friday, January 15, 2027.
 >
 > We're sorry that we ran a server update during billing without a check that stops a second charge. Questions: billing@wexlow.example. We reply within 4 hours.
 
