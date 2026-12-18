@@ -32,7 +32,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 ## Voices
 
 <!-- VOICES:START -->
-**48 voices** ready to use.
+**49 voices** ready to use.
 
 ### English
 
@@ -45,6 +45,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 | [Community guidelines](voices/community-guidelines/VOICE.md) | community rules page, pinned welcome post, forum rules, paid membership rules | Specific, checkable rules with a stated consequence, for members who read them once. |
 | [Community post (Reddit, forums)](voices/reddit-post/VOICE.md) | Reddit, forum post, online community, Hacker News, Discord | Plain text posts for communities that dislike marketing: a result, a question, specifics. |
 | [Comparison article (X vs Y)](voices/comparison-post/VOICE.md) | blog post, buyer's guide, tool review | Compares two or three tools so a reader can pick one in a minute, with dated prices and tested claims. |
+| [Conference talk proposal](voices/talk-proposal/VOICE.md) | call for proposals, conference submission, meetup talk pitch | Title, abstract and reviewer notes that state a claim, a result with a number and what attendees take away. |
 | [Cover letter](voices/cover-letter/VOICE.md) | cover letter, job application email, application follow-up | Short US application letters that match two job requirements to two checkable results. |
 | [Customer case study](voices/case-study/VOICE.md) | case study, customer story, website | Customer stories where every number has a baseline, a time period and a source. |
 | [Customer support reply](voices/customer-support-reply/VOICE.md) | support email, chat reply, help desk ticket | One-to-one replies that state the answer first, give a real time, and apologize once only if at fault. |
