@@ -32,13 +32,14 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 ## Voices
 
 <!-- VOICES:START -->
-**5 voices** ready to use.
+**6 voices** ready to use.
 
 ### English
 
 | Voice | Use it for | What it sounds like |
 |---|---|---|
 | [Founder LinkedIn post](voices/founder-linkedin/VOICE.md) | LinkedIn post, founder update, lessons-learned post | First-person founder posts that open with a number, tell what happened and end on one lesson. |
+| [Honest sales email](voices/honest-sales-email/VOICE.md) | cold email, launch email, product announcement | A sales email that states the offer and the price plainly, with no pressure tricks. |
 | [Plain help docs](voices/plain-help-docs/VOICE.md) | help center, how-to article, support guide | Numbered, one-action-per-step help pages for people who are not technical. |
 | [Short video script](voices/youtube-short-script/VOICE.md) | youtube shorts, reels, tiktok, short video | Timed 30 to 60 second scripts with a hook, three beats and one call to action. |
 | [Tech newsletter brief](voices/tech-newsletter-brief/VOICE.md) | newsletter, email digest, news roundup | Short, numbers-first news items for busy readers who skim on a phone. |
