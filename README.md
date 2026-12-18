@@ -32,7 +32,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 ## Voices
 
 <!-- VOICES:START -->
-**33 voices** ready to use.
+**34 voices** ready to use.
 
 ### English
 
@@ -45,6 +45,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 | [Customer case study](voices/case-study/VOICE.md) | case study, customer story, website | Customer stories where every number has a baseline, a time period and a source. |
 | [Customer support reply](voices/customer-support-reply/VOICE.md) | support email, chat reply, help desk ticket | One-to-one replies that state the answer first, give a real time, and apologize once only if at fault. |
 | [Ecommerce product description](voices/ecommerce-product-description/VOICE.md) | product listing, online store, marketplace listing | Spec-backed listings for physical products: title, five bullets, short description, specs line. |
+| [FAQ page](voices/faq-page/VOICE.md) | faq page, support page, event page | A standalone FAQ where each answer opens with yes, no or the fact, and hard questions are included. |
 | [Founder LinkedIn post](voices/founder-linkedin/VOICE.md) | LinkedIn post, founder update, lessons-learned post | First-person founder posts that open with a number, tell what happened and end on one lesson. |
 | [Honest sales email](voices/honest-sales-email/VOICE.md) | cold email, launch email, product announcement | A sales email that states the offer and the price plainly, with no pressure tricks. |
 | [How-to blog post](voices/how-to-blog-post/VOICE.md) | blog, tutorial article, search content | Search-friendly tutorial that answers one "how to" question, with the answer first. |
