@@ -32,7 +32,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 ## Voices
 
 <!-- VOICES:START -->
-**39 voices** ready to use.
+**40 voices** ready to use.
 
 ### English
 
@@ -53,6 +53,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 | [Honest sales email](voices/honest-sales-email/VOICE.md) | cold email, launch email, product announcement | A sales email that states the offer and the price plainly, with no pressure tricks. |
 | [How-to blog post](voices/how-to-blog-post/VOICE.md) | blog, tutorial article, search content | Search-friendly tutorial that answers one "how to" question, with the answer first. |
 | [Instagram caption](voices/instagram-caption/VOICE.md) | Instagram caption, carousel post, small brand social post | Photo and carousel captions where line 1 works before "more" and every post asks for one action. |
+| [Interface microcopy](voices/ux-microcopy/VOICE.md) | buttons, error messages, empty states, toasts, dialogs | Short interface strings: buttons, labels, errors, empty states, dialogs and toasts. |
 | [Job post](voices/job-post/VOICE.md) | job listing, careers page, hiring post | Job listings for small companies: pay range up front, real tasks, true requirements, clear hiring steps. |
 | [Meeting recap email](voices/meeting-recap-email/VOICE.md) | meeting follow-up, client email, cross-team email | Decisions, owners and dates from a meeting, sent within a day so everyone can confirm them. |
 | [Monthly investor update](voices/investor-update/VOICE.md) | investor email, adviser update, monthly founder report | A founder's monthly email to investors: same metrics in the same order, bad numbers first-hand, clear asks. |
