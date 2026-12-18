@@ -32,7 +32,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 ## Voices
 
 <!-- VOICES:START -->
-**43 voices** ready to use.
+**44 voices** ready to use.
 
 ### English
 
@@ -60,6 +60,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 | [Meeting recap email](voices/meeting-recap-email/VOICE.md) | meeting follow-up, client email, cross-team email | Decisions, owners and dates from a meeting, sent within a day so everyone can confirm them. |
 | [Monthly investor update](voices/investor-update/VOICE.md) | investor email, adviser update, monthly founder report | A founder's monthly email to investors: same metrics in the same order, bad numbers first-hand, clear asks. |
 | [Newsletter essay](voices/newsletter-essay/VOICE.md) | newsletter essay, subscriber letter, long-form post | A personal 800 to 1,500 word essay for subscribers, built around one argument and its best objection. |
+| [Nonfiction book blurb](voices/book-blurb/VOICE.md) | back cover, book store description, ebook listing | Back-cover and store copy for practical nonfiction that names the problem and lists concrete outcomes. |
 | [Nonprofit donation email](voices/fundraising-email/VOICE.md) | donation appeal, year-end appeal, donor email | A small nonprofit's donation ask: one need, one person, plain amounts, no guilt, no false deadline. |
 | [Online course lesson](voices/course-lesson/VOICE.md) | online course, self-paced lesson, training module | One written lesson with one idea, a worked example, an exercise and a self-check. |
 | [Outage and incident notice](voices/incident-notice/VOICE.md) | status page, customer email, outage notice, billing error notice | Dated, plain updates when a service is down or wrong, with who was hit and what to do. |
