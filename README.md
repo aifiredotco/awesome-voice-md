@@ -2,7 +2,7 @@
 
 **Give your AI agent a writing voice, not just a task.** Copy a `VOICE.md` into your project, tell Claude Code, Codex, Cursor or any agent to follow it, and every draft comes out in the same voice: the same sentence length, the same words, the same structure, and none of the words that make text sound AI-written.
 
-> **Work in progress.** The format, the voice-md skill and the voices listed below are here. More English voices are being added, up to about 50. Watch or star the repo to get them.
+> **Status.** The format, the voice-md skill and 50 voices are here: 46 in English and 4 in Vietnamese. Watch or star the repo to get updates.
 
 ## What is VOICE.md?
 

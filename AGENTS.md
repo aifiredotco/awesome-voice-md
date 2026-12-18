@@ -48,7 +48,7 @@ Vietnamese (write the whole file in Vietnamese except the seven headings, which 
 
 For Vietnamese voices, the "Never use" list must include the AI-sounding Vietnamese phrases (for example "trong bối cảnh", "không chỉ... mà còn" used everywhere, "hãy cùng khám phá", "đột phá", "cách mạng hoá") and the English loanwords this voice avoids.
 
-### Step 2: the voice-md skill
+### Step 2: the voice-md skill (done)
 
 Build `skills/voice-md/SKILL.md` (Claude Code skill format, with `name` and `description` front matter):
 
@@ -61,7 +61,7 @@ Build `skills/voice-md/SKILL.md` (Claude Code skill format, with `name` and `des
 
 Test the skill on four English voices (`founder-linkedin`, `honest-sales-email`, `product-launch-post`, `x-explainer-thread`): give it the After passages as "your writing" and check that the file it makes passes `npm run build`.
 
-### Step 3: grow to 50 voices
+### Step 3: grow to 50 voices (done)
 
 Keep adding voices until there are 50 ready ones. Every new voice is in English. The 4 Vietnamese voices from Step 1 stay as they are; do not add more. Good areas: B2B cold email, podcast show notes, course lesson, internal update to a team, customer support reply, changelog, case study, job post, Reddit post, YouTube long-form script, webinar invite, Amazon or Shopify product description, App Store description, review reply, Substack essay. Check the list first so no two voices overlap; if two would sound almost the same, write one.
 
