@@ -112,7 +112,7 @@ Last updated [time] ET. Next update by [time] ET.
 
 > Subject: Fixed: duplicate card charges, January 14
 >
-> Hi Maya,
+> Hi Odalys,
 >
 > # Fixed: duplicate card charges on January 14
 > Last updated 4:50 p.m. ET. This is the final update.
