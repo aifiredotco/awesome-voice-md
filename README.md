@@ -32,13 +32,14 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 ## Voices
 
 <!-- VOICES:START -->
-**15 voices** ready to use.
+**16 voices** ready to use.
 
 ### English
 
 | Voice | Use it for | What it sounds like |
 |---|---|---|
 | [B2B outreach email](voices/b2b-outreach-email/VOICE.md) | cold outreach, first-touch email, sales development | A first cold email to one named person, asking for a short call, with no price and one follow-up. |
+| [Customer support reply](voices/customer-support-reply/VOICE.md) | support email, chat reply, help desk ticket | One-to-one replies that state the answer first, give a real time, and apologize once only if at fault. |
 | [Ecommerce product description](voices/ecommerce-product-description/VOICE.md) | product listing, online store, marketplace listing | Spec-backed listings for physical products: title, five bullets, short description, specs line. |
 | [Founder LinkedIn post](voices/founder-linkedin/VOICE.md) | LinkedIn post, founder update, lessons-learned post | First-person founder posts that open with a number, tell what happened and end on one lesson. |
 | [Honest sales email](voices/honest-sales-email/VOICE.md) | cold email, launch email, product announcement | A sales email that states the offer and the price plainly, with no pressure tricks. |
