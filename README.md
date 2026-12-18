@@ -32,7 +32,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 ## Voices
 
 <!-- VOICES:START -->
-**31 voices** ready to use.
+**32 voices** ready to use.
 
 ### English
 
@@ -50,6 +50,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 | [How-to blog post](voices/how-to-blog-post/VOICE.md) | blog, tutorial article, search content | Search-friendly tutorial that answers one "how to" question, with the answer first. |
 | [Instagram caption](voices/instagram-caption/VOICE.md) | Instagram caption, carousel post, small brand social post | Photo and carousel captions where line 1 works before "more" and every post asks for one action. |
 | [Job post](voices/job-post/VOICE.md) | job listing, careers page, hiring post | Job listings for small companies: pay range up front, real tasks, true requirements, clear hiring steps. |
+| [Monthly investor update](voices/investor-update/VOICE.md) | investor email, adviser update, monthly founder report | A founder's monthly email to investors: same metrics in the same order, bad numbers first-hand, clear asks. |
 | [Newsletter essay](voices/newsletter-essay/VOICE.md) | newsletter essay, subscriber letter, long-form post | A personal 800 to 1,500 word essay for subscribers, built around one argument and its best objection. |
 | [Online course lesson](voices/course-lesson/VOICE.md) | online course, self-paced lesson, training module | One written lesson with one idea, a worked example, an exercise and a self-check. |
 | [Plain help docs](voices/plain-help-docs/VOICE.md) | help center, how-to article, support guide | Numbered, one-action-per-step help pages for people who are not technical. |
