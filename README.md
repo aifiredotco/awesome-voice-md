@@ -32,7 +32,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 ## Voices
 
 <!-- VOICES:START -->
-**23 voices** ready to use.
+**24 voices** ready to use.
 
 ### English
 
@@ -51,6 +51,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 | [Plain help docs](voices/plain-help-docs/VOICE.md) | help center, how-to article, support guide | Numbered, one-action-per-step help pages for people who are not technical. |
 | [Podcast show notes](voices/podcast-show-notes/VOICE.md) | podcast episode page, podcast app description, show notes | Plain episode notes with a title that names the lesson, timestamps that state takeaways, and one ask. |
 | [Product launch post](voices/product-launch-post/VOICE.md) | launch announcement, blog post, newsletter, social post | Plain launch announcements that state what, who, price and date, and list the limits. |
+| [Public review reply](voices/review-reply/VOICE.md) | review reply, map listing, local business | Short public replies from a local business owner to customer reviews, written for the next customer. |
 | [SaaS landing page](voices/saas-landing-page/VOICE.md) | landing page, product page, hero section, FAQ, call to action | Plain landing page copy: one promise, three outcomes, real proof, honest answers to doubts. |
 | [Short video script](voices/youtube-short-script/VOICE.md) | youtube shorts, reels, tiktok, short video | Timed 30 to 60 second scripts with a hook, three beats and one call to action. |
 | [Tech newsletter brief](voices/tech-newsletter-brief/VOICE.md) | newsletter, email digest, news roundup | Short, numbers-first news items for busy readers who skim on a phone. |
