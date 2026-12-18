@@ -32,7 +32,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 ## Voices
 
 <!-- VOICES:START -->
-**47 voices** ready to use.
+**48 voices** ready to use.
 
 ### English
 
@@ -72,6 +72,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 | [Product launch post](voices/product-launch-post/VOICE.md) | launch announcement, blog post, newsletter, social post | Plain launch announcements that state what, who, price and date, and list the limits. |
 | [Property listing](voices/real-estate-listing/VOICE.md) | home for sale, rental listing, listing site | Fact-first home and rental listings that describe the property, not the buyer, in fair-housing terms. |
 | [Public review reply](voices/review-reply/VOICE.md) | review reply, map listing, local business | Short public replies from a local business owner to customer reviews, written for the next customer. |
+| [Review and testimonial request](voices/testimonial-request-email/VOICE.md) | testimonial request, review request, customer quote, follow-up email, text message | Asks a happy customer for an honest review or quote, with 3 prompts, 3 minutes, and an easy no. |
 | [SaaS landing page](voices/saas-landing-page/VOICE.md) | landing page, product page, hero section, FAQ, call to action | Plain landing page copy: one promise, three outcomes, real proof, honest answers to doubts. |
 | [Short video script](voices/youtube-short-script/VOICE.md) | youtube shorts, reels, tiktok, short video | Timed 30 to 60 second scripts with a hook, three beats and one call to action. |
 | [Sponsor message (newsletter or podcast)](voices/sponsor-message/VOICE.md) | newsletter sponsor slot, podcast ad read, creator sponsorship | A paid sponsor slot in the creator's own voice, labeled up front, with one offer and its real terms. |
