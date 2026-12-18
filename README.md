@@ -32,12 +32,13 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 ## Voices
 
 <!-- VOICES:START -->
-**42 voices** ready to use.
+**43 voices** ready to use.
 
 ### English
 
 | Voice | Use it for | What it sounds like |
 |---|---|---|
+| [About page and bio](voices/about-page/VOICE.md) | about page, short bio, speaker page, profile | An About page for a small business or freelancer, plus 3 third-person bios of set lengths. |
 | [App store listing](voices/app-store-description/VOICE.md) | app store, google play, mobile app listing | A store page that says what the app does in three lines and states the price and cancel steps plainly. |
 | [B2B outreach email](voices/b2b-outreach-email/VOICE.md) | cold outreach, first-touch email, sales development | A first cold email to one named person, asking for a short call, with no price and one follow-up. |
 | [Changelog and release notes](voices/changelog/VOICE.md) | release notes, changelog, in-app what's new | Dated lists of small product changes, one line each, grouped by type, past tense. |
