@@ -32,7 +32,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 ## Voices
 
 <!-- VOICES:START -->
-**40 voices** ready to use.
+**41 voices** ready to use.
 
 ### English
 
@@ -50,6 +50,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 | [Event recap post](voices/event-recap-post/VOICE.md) | blog post, newsletter, conference recap, trade show recap | Takeaways from a conference or meetup, written for people who could not attend. |
 | [FAQ page](voices/faq-page/VOICE.md) | faq page, support page, event page | A standalone FAQ where each answer opens with yes, no or the fact, and hard questions are included. |
 | [Founder LinkedIn post](voices/founder-linkedin/VOICE.md) | LinkedIn post, founder update, lessons-learned post | First-person founder posts that open with a number, tell what happened and end on one lesson. |
+| [Hands-on product review](voices/product-review-article/VOICE.md) | product review, blog, newsletter, affiliate site | First-person reviews of one product, with test results, flaws, a stated price date and a disclosure. |
 | [Honest sales email](voices/honest-sales-email/VOICE.md) | cold email, launch email, product announcement | A sales email that states the offer and the price plainly, with no pressure tricks. |
 | [How-to blog post](voices/how-to-blog-post/VOICE.md) | blog, tutorial article, search content | Search-friendly tutorial that answers one "how to" question, with the answer first. |
 | [Instagram caption](voices/instagram-caption/VOICE.md) | Instagram caption, carousel post, small brand social post | Photo and carousel captions where line 1 works before "more" and every post asks for one action. |
