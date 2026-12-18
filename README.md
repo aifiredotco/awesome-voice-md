@@ -32,7 +32,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 ## Voices
 
 <!-- VOICES:START -->
-**34 voices** ready to use.
+**35 voices** ready to use.
 
 ### English
 
@@ -42,6 +42,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 | [B2B outreach email](voices/b2b-outreach-email/VOICE.md) | cold outreach, first-touch email, sales development | A first cold email to one named person, asking for a short call, with no price and one follow-up. |
 | [Changelog and release notes](voices/changelog/VOICE.md) | release notes, changelog, in-app what's new | Dated lists of small product changes, one line each, grouped by type, past tense. |
 | [Community post (Reddit, forums)](voices/reddit-post/VOICE.md) | Reddit, forum post, online community, Hacker News, Discord | Plain text posts for communities that dislike marketing: a result, a question, specifics. |
+| [Comparison article (X vs Y)](voices/comparison-post/VOICE.md) | blog post, buyer's guide, tool review | Compares two or three tools so a reader can pick one in a minute, with dated prices and tested claims. |
 | [Customer case study](voices/case-study/VOICE.md) | case study, customer story, website | Customer stories where every number has a baseline, a time period and a source. |
 | [Customer support reply](voices/customer-support-reply/VOICE.md) | support email, chat reply, help desk ticket | One-to-one replies that state the answer first, give a real time, and apologize once only if at fault. |
 | [Ecommerce product description](voices/ecommerce-product-description/VOICE.md) | product listing, online store, marketplace listing | Spec-backed listings for physical products: title, five bullets, short description, specs line. |
