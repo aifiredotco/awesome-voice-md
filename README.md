@@ -32,7 +32,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 ## Voices
 
 <!-- VOICES:START -->
-**24 voices** ready to use.
+**25 voices** ready to use.
 
 ### English
 
@@ -56,6 +56,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 | [Short video script](voices/youtube-short-script/VOICE.md) | youtube shorts, reels, tiktok, short video | Timed 30 to 60 second scripts with a hook, three beats and one call to action. |
 | [Tech newsletter brief](voices/tech-newsletter-brief/VOICE.md) | newsletter, email digest, news roundup | Short, numbers-first news items for busy readers who skim on a phone. |
 | [Webinar invite](voices/webinar-invite/VOICE.md) | webinar invite, event page, email invitation, workshop announcement | Invites to a live online session that state the skill, the time zones, the audience and the replay terms. |
+| [Weekly team update](voices/internal-team-update/VOICE.md) | team update, status email, chat post | A weekly written update from a team lead, with bad news first, numbers and named owners. |
 | [X explainer thread](voices/x-explainer-thread/VOICE.md) | X thread, social explainer, teaching post | A 5 to 8 post thread that teaches one idea, one point per post. |
 | [YouTube video script (long)](voices/youtube-long-script/VOICE.md) | YouTube tutorial, explainer video, screen recording, talking head | Chaptered 8 to 15 minute scripts with timestamps, a pattern break every 60 to 90 seconds. |
 
