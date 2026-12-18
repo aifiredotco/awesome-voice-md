@@ -32,7 +32,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 ## Voices
 
 <!-- VOICES:START -->
-**29 voices** ready to use.
+**30 voices** ready to use.
 
 ### English
 
@@ -48,6 +48,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 | [Founder LinkedIn post](voices/founder-linkedin/VOICE.md) | LinkedIn post, founder update, lessons-learned post | First-person founder posts that open with a number, tell what happened and end on one lesson. |
 | [Honest sales email](voices/honest-sales-email/VOICE.md) | cold email, launch email, product announcement | A sales email that states the offer and the price plainly, with no pressure tricks. |
 | [How-to blog post](voices/how-to-blog-post/VOICE.md) | blog, tutorial article, search content | Search-friendly tutorial that answers one "how to" question, with the answer first. |
+| [Instagram caption](voices/instagram-caption/VOICE.md) | Instagram caption, carousel post, small brand social post | Photo and carousel captions where line 1 works before "more" and every post asks for one action. |
 | [Job post](voices/job-post/VOICE.md) | job listing, careers page, hiring post | Job listings for small companies: pay range up front, real tasks, true requirements, clear hiring steps. |
 | [Newsletter essay](voices/newsletter-essay/VOICE.md) | newsletter essay, subscriber letter, long-form post | A personal 800 to 1,500 word essay for subscribers, built around one argument and its best objection. |
 | [Online course lesson](voices/course-lesson/VOICE.md) | online course, self-paced lesson, training module | One written lesson with one idea, a worked example, an exercise and a self-check. |
