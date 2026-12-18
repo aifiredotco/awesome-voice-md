@@ -32,7 +32,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 ## Voices
 
 <!-- VOICES:START -->
-**28 voices** ready to use.
+**29 voices** ready to use.
 
 ### English
 
@@ -52,6 +52,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 | [Newsletter essay](voices/newsletter-essay/VOICE.md) | newsletter essay, subscriber letter, long-form post | A personal 800 to 1,500 word essay for subscribers, built around one argument and its best objection. |
 | [Online course lesson](voices/course-lesson/VOICE.md) | online course, self-paced lesson, training module | One written lesson with one idea, a worked example, an exercise and a self-check. |
 | [Plain help docs](voices/plain-help-docs/VOICE.md) | help center, how-to article, support guide | Numbered, one-action-per-step help pages for people who are not technical. |
+| [Plain press release](voices/press-release/VOICE.md) | press release, news release, company news page | A news release a reporter can judge in 10 seconds: who did what, with a number, then proof. |
 | [Podcast show notes](voices/podcast-show-notes/VOICE.md) | podcast episode page, podcast app description, show notes | Plain episode notes with a title that names the lesson, timestamps that state takeaways, and one ask. |
 | [Product launch post](voices/product-launch-post/VOICE.md) | launch announcement, blog post, newsletter, social post | Plain launch announcements that state what, who, price and date, and list the limits. |
 | [Public review reply](voices/review-reply/VOICE.md) | review reply, map listing, local business | Short public replies from a local business owner to customer reviews, written for the next customer. |
