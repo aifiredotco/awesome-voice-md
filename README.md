@@ -1,0 +1,81 @@
+# Awesome VOICE.md
+
+**Give your AI agent a writing voice, not just a task.** Copy a `VOICE.md` into your project, tell Claude Code, Codex, Cursor or any agent to follow it, and every draft comes out in the same voice: the same sentence length, the same words, the same structure, and none of the words that make text sound AI-written.
+
+> **Work in progress.** The format and the first voice are here. More voices in English and Vietnamese are being added every day. Watch or star the repo to get them.
+
+## What is VOICE.md?
+
+A plain markdown file that tells an AI agent *how to write*. Your `AGENTS.md` or `CLAUDE.md` says what to build. `DESIGN.md` says how it should look. `VOICE.md` says how it should sound.
+
+| File | Tells the agent |
+|---|---|
+| `AGENTS.md` / `CLAUDE.md` | How to work on the project |
+| `DESIGN.md` | How the UI should look |
+| **`VOICE.md`** | **How the writing should sound** |
+
+Tools that strip "AI tells" from a finished draft fix the output after the fact. A VOICE.md works before the first word: it gives the agent rules to write by.
+
+## How to use it
+
+1. Pick a voice below and copy its `VOICE.md` into your project folder.
+2. Add one line to your `CLAUDE.md` or `AGENTS.md`:
+
+   ```text
+   When you write any text for readers, follow VOICE.md.
+   ```
+
+3. Ask for the draft as usual. Each voice ends with prompts you can paste.
+
+No install, no API key. It works in any chat too: paste the file, then your request.
+
+## Voices
+
+<!-- VOICES:START -->
+**1 voice** ready to use.
+
+### English
+
+| Voice | Use it for | What it sounds like |
+|---|---|---|
+| [Tech newsletter brief](voices/tech-newsletter-brief/VOICE.md) | newsletter, email digest, news roundup | Short, numbers-first news items for busy readers who skim on a phone. |
+<!-- VOICES:END -->
+
+## What's inside each VOICE.md
+
+| # | Section | What it fixes |
+|---|---|---|
+| 1 | Voice and reader | Who reads it and 3 to 5 traits of the voice |
+| 2 | Sentences | Length, rhythm, how to open and close |
+| 3 | Words | Words to use, and words this voice never uses |
+| 4 | Structure and formatting | A skeleton the agent fills in, plus rules for lists, bold, emoji and links |
+| 5 | Do and don't | Concrete rules you can check a draft against |
+| 6 | Before and after | The same facts as a typical AI draft and in this voice |
+| 7 | Prompts for your agent | Ready-to-paste prompts |
+
+The full format is in [SPEC.md](SPEC.md). A blank file to start from is in [templates/VOICE.md](templates/VOICE.md).
+
+## Make a VOICE.md from your own writing
+
+A skill that reads 5 to 10 things you wrote and turns them into your own VOICE.md is on the way in [skills/voice-md](skills/voice-md).
+
+## Rules for this collection
+
+- **Voices are styles, not people.** No voice copies a real person or a named company's voice, and no file says "write like [name]".
+- **Examples are made up.** Before-and-after passages use invented products and numbers.
+- **Every voice is checked.** `npm test` and `npm run check` must pass, and each file has all seven sections and a real before-and-after.
+
+## Add a voice
+
+Copy `templates/VOICE.md` to `voices/<your-slug>/VOICE.md`, fill in every section, set `status: ready`, run `npm run build`, and open a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## From AI Fire
+
+This collection is made by [AI Fire](https://www.aifire.co/?utm_source=github&utm_medium=readme&utm_campaign=awesome-voice-md), a daily AI newsletter and a home for Claude skills and templates for non-coders.
+
+- More free tools: [product.aifire.co](https://product.aifire.co/?utm_source=github&utm_medium=readme&utm_campaign=awesome-voice-md)
+- One new AI product a day: [1 Product a Day](https://github.com/aifiredotco/1-product-a-day)
+
+## License
+
+[CC0 1.0](LICENSE). Use, copy and change the voices for anything, no credit needed.
