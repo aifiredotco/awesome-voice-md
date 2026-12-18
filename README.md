@@ -32,7 +32,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 ## Voices
 
 <!-- VOICES:START -->
-**20 voices** ready to use.
+**21 voices** ready to use.
 
 ### English
 
@@ -54,6 +54,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 | [Short video script](voices/youtube-short-script/VOICE.md) | youtube shorts, reels, tiktok, short video | Timed 30 to 60 second scripts with a hook, three beats and one call to action. |
 | [Tech newsletter brief](voices/tech-newsletter-brief/VOICE.md) | newsletter, email digest, news roundup | Short, numbers-first news items for busy readers who skim on a phone. |
 | [X explainer thread](voices/x-explainer-thread/VOICE.md) | X thread, social explainer, teaching post | A 5 to 8 post thread that teaches one idea, one point per post. |
+| [YouTube video script (long)](voices/youtube-long-script/VOICE.md) | YouTube tutorial, explainer video, screen recording, talking head | Chaptered 8 to 15 minute scripts with timestamps, a pattern break every 60 to 90 seconds. |
 
 ### Tiếng Việt
 
