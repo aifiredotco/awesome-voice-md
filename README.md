@@ -32,7 +32,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 ## Voices
 
 <!-- VOICES:START -->
-**38 voices** ready to use.
+**39 voices** ready to use.
 
 ### English
 
@@ -63,6 +63,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 | [Plain press release](voices/press-release/VOICE.md) | press release, news release, company news page | A news release a reporter can judge in 10 seconds: who did what, with a number, then proof. |
 | [Podcast show notes](voices/podcast-show-notes/VOICE.md) | podcast episode page, podcast app description, show notes | Plain episode notes with a title that names the lesson, timestamps that state takeaways, and one ask. |
 | [Product launch post](voices/product-launch-post/VOICE.md) | launch announcement, blog post, newsletter, social post | Plain launch announcements that state what, who, price and date, and list the limits. |
+| [Property listing](voices/real-estate-listing/VOICE.md) | home for sale, rental listing, listing site | Fact-first home and rental listings that describe the property, not the buyer, in fair-housing terms. |
 | [Public review reply](voices/review-reply/VOICE.md) | review reply, map listing, local business | Short public replies from a local business owner to customer reviews, written for the next customer. |
 | [SaaS landing page](voices/saas-landing-page/VOICE.md) | landing page, product page, hero section, FAQ, call to action | Plain landing page copy: one promise, three outcomes, real proof, honest answers to doubts. |
 | [Short video script](voices/youtube-short-script/VOICE.md) | youtube shorts, reels, tiktok, short video | Timed 30 to 60 second scripts with a hook, three beats and one call to action. |
