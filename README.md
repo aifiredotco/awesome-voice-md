@@ -32,12 +32,13 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 ## Voices
 
 <!-- VOICES:START -->
-**1 voice** ready to use.
+**2 voices** ready to use.
 
 ### English
 
 | Voice | Use it for | What it sounds like |
 |---|---|---|
+| [Founder LinkedIn post](voices/founder-linkedin/VOICE.md) | LinkedIn post, founder update, lessons-learned post | First-person founder posts that open with a number, tell what happened and end on one lesson. |
 | [Tech newsletter brief](voices/tech-newsletter-brief/VOICE.md) | newsletter, email digest, news roundup | Short, numbers-first news items for busy readers who skim on a phone. |
 <!-- VOICES:END -->
 
