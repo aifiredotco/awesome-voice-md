@@ -32,7 +32,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 ## Voices
 
 <!-- VOICES:START -->
-**45 voices** ready to use.
+**46 voices** ready to use.
 
 ### English
 
@@ -65,6 +65,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 | [Nonprofit donation email](voices/fundraising-email/VOICE.md) | donation appeal, year-end appeal, donor email | A small nonprofit's donation ask: one need, one person, plain amounts, no guilt, no false deadline. |
 | [Online course lesson](voices/course-lesson/VOICE.md) | online course, self-paced lesson, training module | One written lesson with one idea, a worked example, an exercise and a self-check. |
 | [Outage and incident notice](voices/incident-notice/VOICE.md) | status page, customer email, outage notice, billing error notice | Dated, plain updates when a service is down or wrong, with who was hit and what to do. |
+| [Pitch deck slides](voices/pitch-deck-copy/VOICE.md) | pitch deck, investor deck, partner deck | Slide-by-slide deck copy: one claim per slide, every number sourced or marked as an estimate. |
 | [Plain help docs](voices/plain-help-docs/VOICE.md) | help center, how-to article, support guide | Numbered, one-action-per-step help pages for people who are not technical. |
 | [Plain press release](voices/press-release/VOICE.md) | press release, news release, company news page | A news release a reporter can judge in 10 seconds: who did what, with a number, then proof. |
 | [Podcast show notes](voices/podcast-show-notes/VOICE.md) | podcast episode page, podcast app description, show notes | Plain episode notes with a title that names the lesson, timestamps that state takeaways, and one ask. |
