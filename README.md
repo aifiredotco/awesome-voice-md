@@ -32,7 +32,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 ## Voices
 
 <!-- VOICES:START -->
-**49 voices** ready to use.
+**50 voices** ready to use.
 
 ### English
 
@@ -78,6 +78,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 | [Short video script](voices/youtube-short-script/VOICE.md) | youtube shorts, reels, tiktok, short video | Timed 30 to 60 second scripts with a hook, three beats and one call to action. |
 | [Sponsor message (newsletter or podcast)](voices/sponsor-message/VOICE.md) | newsletter sponsor slot, podcast ad read, creator sponsorship | A paid sponsor slot in the creator's own voice, labeled up front, with one offer and its real terms. |
 | [Tech newsletter brief](voices/tech-newsletter-brief/VOICE.md) | newsletter, email digest, news roundup | Short, numbers-first news items for busy readers who skim on a phone. |
+| [Text message to customers](voices/sms-marketing-text/VOICE.md) | SMS, app push, appointment reminder, order update | One-fact texts from a small business to opted-in customers, under 160 characters. |
 | [Webinar invite](voices/webinar-invite/VOICE.md) | webinar invite, event page, email invitation, workshop announcement | Invites to a live online session that state the skill, the time zones, the audience and the replay terms. |
 | [Weekly team update](voices/internal-team-update/VOICE.md) | team update, status email, chat post | A weekly written update from a team lead, with bad news first, numbers and named owners. |
 | [Welcome email](voices/welcome-email/VOICE.md) | welcome email, onboarding email, newsletter signup, new account | First email after signup: delivers what was promised, sets the schedule, asks one question. |
