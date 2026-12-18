@@ -126,27 +126,31 @@ saw the review before publishing.]
 > **Price:** $129 on December 18, 2026, from the maker's store. Price may have changed.
 >
 > HOW I TESTED
-> I used it every day for 90 days, about 2 cups of coffee a day, for pour-over and drip. I bought it for $129 with my own money. I did not test it for espresso or cold brew.
+> I used the Dorrow Mill 40 every morning for 90 days, 90 runs in all, for pour-over and drip. Each run was one 18 g dose, which made about 2 cups. I weighed every dose on a scale that reads to 0.1 g and timed the first 30 runs with a phone stopwatch. In total I ground 1,620 g of beans from three roasters, all medium roasts.
+>
+> I bought it for $129 with my own money. The maker had no part in the purchase, and I did not ask for a discount. I did not test it for espresso, cold brew or French press. I also did not test it past day 90, so I cannot speak to wear on the burrs after a year of daily use.
 >
 > WHAT IT DOES WELL
 > 1. Fast grinding
-> It ground 18 g of beans in 14 seconds, against 25 seconds for my old blade grinder. I stopped watching it.
+> It ground 18 g of beans in 14 seconds, averaged over 30 timed runs, with a range of 13 to 15 seconds. My old blade grinder took 25 seconds for the same dose. A full 40 g hopper took 31 seconds, and over 90 days the faster dose saved me 16.5 minutes. I stopped watching the clock.
 > 2. Even grounds
-> I sifted 20 g of a medium grind through a 1 mm sieve; 16 g stayed on top, so 80% was in the target range. The cup tasted the same each day.
+> I sifted 20 g of a medium grind through a 1 mm sieve on days 1, 45 and 90. Each time 16 g stayed on top, so 80% was in the target range. The other 4 g, or 20%, was fine powder that fell through. My pour-over drawdown stayed between 2 minutes 50 seconds and 3 minutes 10 seconds, and the cup tasted the same each day.
 > 3. Little waste
-> It kept 0.3 g of beans inside after each run, about 1.7% of an 18 g dose.
+> It kept 0.3 g of beans inside after each run, about 1.7% of an 18 g dose. I measured that by weighing the empty grinder before and after. Across 90 runs that came to 27 g, or about 1.5 doses over the whole test. When I switched beans, at most 0.3 g of the old ones reached the next cup.
 >
 > WHAT IT DOES BADLY
 > 1. Noise
-> My phone's meter read 78 dB at 12 inches, about the level of a vacuum cleaner. My partner heard it through a closed bedroom door.
+> My phone's meter read 78 dB at 12 inches, against 38 dB for the quiet kitchen before I started, about the level of a vacuum cleaner. My partner heard it through a closed bedroom door on all 10 mornings I asked. I tried a folded towel under it, which cut the reading by 4 dB to 74 dB. Light sleepers in the next room will hear it too.
 > 2. Small hopper
-> It holds 40 g, which is two doses. If you brew for four people, you refill twice.
+> It holds 40 g, which is two 18 g doses with 4 g to spare. A pot for four people at 2 cups each needs 72 g, so I refilled once mid-grind. On 6 weekend mornings with guests, each refill added about 20 seconds. Anyone who brews for a full table will notice the pause.
+> 3. Slow cleaning
+> Taking it apart for a full clean took 4 minutes, timed on day 30 and again on day 90. I cleaned it once a week, 12 times in all, for 48 minutes in total. My old blade grinder needed a 30-second wipe, so this one costs more time for anyone who dislikes cleaning chores.
 >
 > ONE SURPRISE
-> Static was the problem I expected and did not get. Grounds stayed in the cup, with no loose grounds on the counter in 90 days.
+> Static was the problem I expected and did not get. For the first 30 days I checked the counter after every run and counted 0 loose grounds. After that I checked once a week through day 90 and still found none. The spec sheet says nothing about static, and the grounds fell straight into the cup.
 >
 > IF IT DOES NOT FIT
-> A hand grinder under $60 is quiet and has a similar grind range, but takes about 90 seconds per dose.
+> A hand grinder under $60 is quiet, has a similar grind range, and costs less than half as much as this one. It takes about 90 seconds per dose, a figure from a hand grinder I used before this test. Over 90 days that is 135 minutes of cranking, against 21 minutes with this one. It suits a small kitchen next to a bedroom, and it needs no outlet to run in a rented flat.
 >
 > DISCLOSURE
 > I paid for this grinder. The links on this page are not affiliate links, and the maker has not seen this review.
