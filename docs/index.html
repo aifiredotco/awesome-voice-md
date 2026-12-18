@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awesome VOICE.md: free VOICE.md files that make AI agents write in a clear voice</title>
+<meta name="description" content="50 free VOICE.md files. Copy one into your project and your AI agent writes emails, posts, pages and docs in a clear voice instead of generic AI prose. Works with Claude Code, Codex, Cursor or any chat.">
+<meta property="og:title" content="Awesome VOICE.md: make your AI write in a voice, not like AI">
+<meta property="og:description" content="50 free VOICE.md files with before and after examples. Copy one, and your AI agent follows its rules when it writes.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aifiredotco.github.io/awesome-voice-md/">
+<meta property="og:image" content="https://raw.githubusercontent.com/aifiredotco/awesome-voice-md/main/assets/before-after.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#181613">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23181613'/%3E%3Cpath d='M9 8h14v3H9zM9 14h14v3H9zM9 20h8v3H9z' fill='%23ee7a55'/%3E%3C/svg%3E">
+<style>
+:root {
+  --bg:#181613; --surface:#211e19; --surface-2:#2a2620; --line:#38332b; --line-strong:#554e42;
+  --text:#f0eadf; --muted:#b9b1a2; --faint:#968e7e;
+  --accent:#ee7a55; --on-accent:#1c0f09; --focus:#f3b08f; --bad:#f08a7a;
+  --serif:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  color-scheme:dark;
+}
+@media (prefers-color-scheme:light){
+  :root{ --bg:#f7f2e8; --surface:#fffdf8; --surface-2:#f0e9db; --line:#e0d7c4; --line-strong:#b9ad94;
+    --text:#1f1b16; --muted:#564f43; --faint:#6b6354; --accent:#b4401c; --on-accent:#ffffff; --focus:#b4401c; --bad:#a3301a; color-scheme:light; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 var(--sans)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.brand{font:600 15px var(--mono);letter-spacing:-.01em}
+.gh{font-size:14px;color:var(--muted);text-decoration:none;border:1px solid var(--line-strong);border-radius:6px;padding:5px 12px}
+.gh:hover{color:var(--text);border-color:var(--text)}
+.hero{padding:56px 0 36px}
+h1{margin:0 0 16px;font:700 clamp(34px,6vw,58px)/1.06 var(--serif);letter-spacing:-.02em;max-width:18ch}
+.hero p{margin:0;max-width:60ch;color:var(--muted);font-size:18px}
+.hero code,.how code{font-family:var(--mono);font-size:.9em;color:var(--text)}
+.stats{margin-top:20px;font:14px var(--mono);color:var(--faint)}
+h2{font:700 26px/1.2 var(--serif);margin:0 0 18px;letter-spacing:-.01em}
+.how{padding:28px 0 40px;border-top:1px solid var(--line)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px;color:var(--muted)}
+.steps li::before{content:counter(s);display:block;font:700 28px/1 var(--serif);color:var(--accent);margin-bottom:8px}
+.steps b{color:var(--text);font-weight:600}
+.codebox{margin-top:14px;display:flex;align-items:center;gap:10px;background:var(--surface-2);border:1px solid var(--line);border-radius:8px;padding:10px 10px 10px 16px}
+.codebox code{flex:1;font:14px/1.5 var(--mono);color:var(--text);overflow-wrap:anywhere}
+.btn{appearance:none;font:600 14px var(--sans);border-radius:7px;padding:9px 16px;cursor:pointer;border:1px solid var(--line-strong);background:var(--surface);color:var(--text);text-decoration:none;display:inline-block;white-space:nowrap;line-height:1.3}
+.btn:hover{border-color:var(--text)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn.primary:hover{filter:brightness(1.08)}
+.finder{border-top:1px solid var(--line);padding-top:28px}
+.search{width:100%;height:46px;padding:0 14px;border-radius:8px;border:1px solid var(--line-strong);background:var(--surface);color:var(--text);font:16px var(--sans)}
+.search::placeholder{color:var(--faint)}
+.row{display:flex;align-items:baseline;gap:12px;margin-top:12px}
+.lbl{flex:0 0 74px;font:12px var(--mono);color:var(--faint);text-transform:uppercase;letter-spacing:.06em}
+.chips{display:flex;flex-wrap:wrap;gap:6px;min-width:0;flex:1}
+.chip{appearance:none;border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;padding:5px 13px;font:14px var(--sans);cursor:pointer;white-space:nowrap}
+.chip:hover{border-color:var(--line-strong);color:var(--text)}
+.chip[aria-pressed=true]{background:var(--text);color:var(--bg);border-color:var(--text)}
+.chip i{font:normal 12px var(--mono);opacity:.75;margin-left:5px}
+.count{margin:22px 0 10px;font:14px var(--mono);color:var(--faint)}
+.grid{list-style:none;margin:0;padding:0 0 48px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.card{all:unset;box-sizing:border-box;display:flex;flex-direction:column;gap:10px;width:100%;height:100%;cursor:pointer;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px;border-top:3px solid var(--line-strong)}
+.card:hover{border-color:var(--accent);border-top-color:var(--accent)}
+.card:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.grid li{display:flex}
+.grid li[hidden],[hidden]{display:none !important}
+.card h3{margin:0;font:700 19px/1.25 var(--serif);display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+.badge{font:600 11px var(--mono);border:1px solid var(--accent);color:var(--accent);border-radius:4px;padding:1px 6px;flex:none}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:auto}
+.tag{font-size:12px;padding:2px 8px;border-radius:5px;background:var(--surface-2);color:var(--muted);border:1px solid var(--line)}
+.msg{padding:40px 0;color:var(--muted)}
+.msg.err{color:var(--bad)}
+.own{border-top:1px solid var(--line);padding:32px 0 36px}
+.own p{max-width:62ch;color:var(--muted);margin:0 0 16px}
+footer{border-top:1px solid var(--line);padding:24px 0 48px;color:var(--faint);font-size:14px}
+footer p{margin:4px 0}
+footer a{color:var(--muted)}
+/* dialog */
+dialog{padding:0;border:1px solid var(--line-strong);border-radius:12px;background:var(--bg);color:var(--text);width:min(1000px,calc(100vw - 24px));max-height:calc(100vh - 24px)}
+dialog::backdrop{background:rgba(10,8,5,.72)}
+.dl{padding:24px;position:relative}
+.dl h2{margin-right:90px}
+.x{position:absolute;top:16px;right:16px}
+.dl .sum{color:var(--muted);margin:0 0 12px;max-width:62ch}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}
+.pane{background:var(--surface);border:1px solid var(--line);border-radius:8px;min-width:0}
+.pane.after{border-color:var(--accent)}
+.pane h3{margin:0;padding:10px 14px;font:600 12px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--faint);border-bottom:1px solid var(--line)}
+.pane.after h3{color:var(--accent)}
+.pane pre{margin:0;padding:14px;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 var(--sans);max-height:48vh;overflow:auto}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+@media (max-width:700px){
+  .wrap{padding:0 16px}
+  .hero{padding:36px 0 24px}
+  .steps{grid-template-columns:1fr}
+  .row{flex-direction:column;gap:4px;align-items:stretch}
+  .lbl{flex:none}
+  .chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+  .codebox{flex-direction:column;align-items:stretch}
+  .cmp{grid-template-columns:1fr}
+  .dl{padding:18px 16px}
+  .pane pre{max-height:none}
+  .acts .btn{flex:1 1 auto;text-align:center}
+}
+@media (prefers-reduced-motion:no-preference){ .chip,.btn,.card{transition:background-color .12s,border-color .12s,color .12s} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <span class="brand">awesome-voice-md</span>
+    <a class="gh" href="https://github.com/aifiredotco/awesome-voice-md">GitHub &middot; Star on GitHub</a>
+  </div>
+
+  <section class="hero">
+    <h1>Make your AI write in a voice, not like AI.</h1>
+    <p>A <code>VOICE.md</code> is a short file of writing rules: how long sentences run, which words to skip, how a piece is built, with an example. Your AI agent reads it before it writes.</p>
+    <div class="stats" id="stats">Free, no login</div>
+  </section>
+
+  <section class="how" aria-labelledby="how-h">
+    <h2 id="how-h">How to use</h2>
+    <ol class="steps">
+      <li><b>Pick a voice and copy it.</b> Find one below. See the before and after, then copy the file.</li>
+      <li><b>Put it in your project.</b> Save it as <code>VOICE.md</code> in your project folder, or paste it into a chat.</li>
+      <li><b>Add one line</b> to <code>CLAUDE.md</code> or <code>AGENTS.md</code> so the agent reads it every time.</li>
+    </ol>
+    <div class="codebox">
+      <code id="line">When you write any text for readers, follow VOICE.md.</code>
+      <button class="btn" type="button" id="copyline">Copy</button>
+    </div>
+  </section>
+
+  <section class="finder" aria-labelledby="find-h">
+    <h2 id="find-h">Find a voice</h2>
+    <label class="sr" for="q" style="position:absolute;left:-9999px">Search voices</label>
+    <input class="search" id="q" type="search" placeholder="Search by name, what it is for, or a word like &quot;email&quot;" autocomplete="off">
+    <div class="row"><span class="lbl" id="gl">Type</span><div class="chips" id="groups" role="group" aria-labelledby="gl"></div></div>
+    <div class="row"><span class="lbl" id="ll">Language</span><div class="chips" id="langs" role="group" aria-labelledby="ll"></div></div>
+    <p class="count" id="count" role="status" aria-live="polite">Loading voices...</p>
+    <div id="state"></div>
+    <ul class="grid" id="grid"></ul>
+  </section>
+
+  <section class="own" aria-labelledby="own-h">
+    <h2 id="own-h">Make one from your own writing</h2>
+    <p>A free skill reads 5 to 10 things you wrote and builds your own VOICE.md. Your agent can then write the way you do.</p>
+    <a class="btn" href="https://github.com/aifiredotco/awesome-voice-md/tree/main/skills/voice-md">Get the voice-md skill</a>
+  </section>
+
+  <footer>
+    <p>Made by AI Fire. <a href="https://www.aifire.co/?utm_source=github-pages&amp;utm_medium=voice-page&amp;utm_campaign=awesome-voice-md">AI Fire newsletter</a> &middot; <a href="https://product.aifire.co/?utm_source=github-pages&amp;utm_medium=voice-page&amp;utm_campaign=awesome-voice-md">More free tools</a></p>
+    <p>Voices are CC0: use them for anything.</p>
+  </footer>
+</div>
+
+<dialog id="dlg" aria-labelledby="d-name">
+  <div class="dl">
+    <button class="btn x" type="button" id="d-close">Close</button>
+    <h2 id="d-name"></h2>
+    <p class="sum" id="d-sum"></p>
+    <div class="tags" id="d-tags"></div>
+    <div class="cmp">
+      <div class="pane"><h3>Typical AI draft</h3><pre id="d-before"></pre></div>
+      <div class="pane after"><h3>Same facts, in this voice</h3><pre id="d-after"></pre></div>
+    </div>
+    <div class="acts">
+      <button class="btn primary" type="button" id="d-copy">Copy VOICE.md</button>
+      <button class="btn" type="button" id="d-dl">Download VOICE.md</button>
+      <a class="btn" id="d-gh" href="#" target="_blank" rel="noopener">View on GitHub</a>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var REPO='https://github.com/aifiredotco/awesome-voice-md/blob/main/voices/';
+  var data=null, state={q:'',group:'all',lang:'all'}, cards={}, current=null, lastBtn=null;
+  var $=function(id){return document.getElementById(id)};
+  function el(t,c,txt){var e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e}
+
+  function copyText(text,btn,label){
+    function done(){var o=label;btn.textContent='Copied';setTimeout(function(){btn.textContent=o},2000)}
+    function fallback(){
+      var t=document.createElement('textarea');t.value=text;t.setAttribute('readonly','');
+      t.style.cssText='position:fixed;top:0;left:0;opacity:0';(btn.closest('dialog')||document.body).appendChild(t);
+      t.select();try{document.execCommand('copy')}catch(e){}t.remove();btn.focus();done();
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,fallback)}else fallback();
+  }
+  $('copyline').addEventListener('click',function(){copyText($('line').textContent,this,'Copy')});
+
+  function match(v){
+    if(state.group!=='all'&&v.group!==state.group)return false;
+    if(state.lang!=='all'&&v.language!==state.lang)return false;
+    if(!state.q)return true;
+    var h=(v.name+' '+v.summary+' '+v.use_for.join(' ')).toLowerCase();
+    return state.q.toLowerCase().split(/\s+/).every(function(w){return h.indexOf(w)>-1});
+  }
+  function chip(box,label,count,key,val){
+    var b=el('button','chip',label);b.type='button';
+    if(count!=null)b.appendChild(el('i',null,String(count)));
+    b.dataset.val=val;
+    b.addEventListener('click',function(){state[key]=val;render()});
+    box.appendChild(b);return b;
+  }
+  function buildChips(){
+    var g=$('groups'),l=$('langs');
+    chip(g,'All',data.voices.length,'group','all');
+    data.groups.forEach(function(x){
+      var n=data.voices.filter(function(v){return v.group===x.id}).length;
+      if(n)chip(g,x.title,n,'group',x.id);
+    });
+    chip(l,'All',null,'lang','all');chip(l,'English',null,'lang','en');chip(l,'Tiếng Việt',null,'lang','vi');
+  }
+  function buildCards(){
+    var ul=$('grid');
+    data.voices.forEach(function(v){
+      var li=el('li'),b=el('button','card');b.type='button';
+      var h=el('h3',null,null);h.appendChild(el('span',null,v.name));
+      if(v.language==='vi'){var bd=el('span','badge','VI');bd.title='Tiếng Việt';h.appendChild(bd)}
+      b.appendChild(h);b.appendChild(el('p',null,v.summary));
+      var t=el('div','tags');v.use_for.slice(0,3).forEach(function(u){t.appendChild(el('span','tag',u))});
+      b.appendChild(t);
+      b.addEventListener('click',function(){lastBtn=b;location.hash=v.slug;openVoice(v.slug)});
+      li.appendChild(b);ul.appendChild(li);cards[v.slug]={li:li,btn:b,v:v};
+    });
+  }
+  function render(){
+    var n=0;
+    data.voices.forEach(function(v){var ok=match(v);cards[v.slug].li.hidden=!ok;if(ok)n++});
+    document.querySelectorAll('.chip').forEach(function(c){
+      var key=c.parentNode.id==='groups'?'group':'lang';
+      c.setAttribute('aria-pressed',String(state[key]===c.dataset.val));
+    });
+    $('count').textContent=n+(n===1?' voice':' voices');
+    var s=$('state');s.textContent='';
+    if(!n){var m=el('div','msg','No voices match. Try a shorter search or pick "All".');
+      var r=el('button','btn','Clear filters');r.type='button';r.style.marginLeft='12px';
+      r.addEventListener('click',function(){state={q:'',group:'all',lang:'all'};$('q').value='';render()});
+      m.appendChild(r);s.appendChild(m)}
+  }
+  $('q').addEventListener('input',function(){state.q=this.value.trim();if(data)render()});
+
+  var dlg=$('dlg');
+  function openVoice(slug){
+    var c=cards[slug];if(!c)return;var v=c.v;current=v;
+    $('d-name').textContent=v.name;$('d-sum').textContent=v.summary;
+    var t=$('d-tags');t.textContent='';v.use_for.forEach(function(u){t.appendChild(el('span','tag',u))});
+    $('d-before').textContent=v.before;$('d-after').textContent=v.after;
+    $('d-gh').href=REPO+encodeURIComponent(v.slug)+'/VOICE.md';
+    $('d-copy').textContent='Copy VOICE.md';
+    if(!dlg.open){lastBtn=lastBtn||c.btn;dlg.showModal()}
+    dlg.scrollTop=0;
+  }
+  $('d-copy').addEventListener('click',function(){if(current)copyText(current.file,this,'Copy VOICE.md')});
+  $('d-dl').addEventListener('click',function(){
+    if(!current)return;
+    var u=URL.createObjectURL(new Blob([current.file],{type:'text/markdown;charset=utf-8'}));
+    var a=document.createElement('a');a.href=u;a.download='VOICE.md';document.body.appendChild(a);a.click();a.remove();
+    setTimeout(function(){URL.revokeObjectURL(u)},1000);
+  });
+  $('d-close').addEventListener('click',function(){dlg.close()});
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+  dlg.addEventListener('close',function(){
+    if(location.hash)history.replaceState(null,'',location.pathname+location.search);
+    current=null;if(lastBtn){lastBtn.focus();lastBtn=null}
+  });
+  function fromHash(){
+    var s=decodeURIComponent(location.hash.slice(1));
+    if(!data)return;
+    if(s&&cards[s]){if(!(dlg.open&&current&&current.slug===s))openVoice(s)}
+    else if(dlg.open)dlg.close();
+  }
+  window.addEventListener('hashchange',fromHash);
+
+  function load(){
+    $('count').textContent='Loading voices...';
+    fetch('voices.json').then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(d){
+      data=d;
+      var en=d.voices.some(function(v){return v.language==='en'});
+      $('stats').textContent=d.voices.length+' voices \u00b7 '+(en?'English and Tiếng Việt':'Tiếng Việt')+' \u00b7 Free, no login';
+      buildChips();buildCards();render();fromHash();
+    }).catch(function(){
+      $('count').textContent='';
+      var s=$('state');s.textContent='';
+      var m=el('div','msg err','Could not load the voices. Check your connection and try again. ');
+      var b=el('button','btn','Retry');b.type='button';b.addEventListener('click',function(){s.textContent='';load()});
+      m.appendChild(b);s.appendChild(m);
+    });
+  }
+  load();
+})();
+</script>
+</body>
+</html>

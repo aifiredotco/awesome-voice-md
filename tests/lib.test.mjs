@@ -63,3 +63,32 @@ test('splice replaces only the generated block', () => {
   assert.equal(splice(readme, 'new'), 'a\n<!-- VOICES:START -->\nnew\n<!-- VOICES:END -->\nb');
   assert.throws(() => splice('none', 'x'));
 });
+
+test('splitBeforeAfter pulls the two quoted passages out as plain text', async () => {
+  const { splitBeforeAfter } = await import('../scripts/lib.mjs');
+  const section = '\n**Before**\n\n> Line one\n>\n> Line two\n\n**After**\n\n> Better line\n\n';
+  assert.deepEqual(splitBeforeAfter(section), { before: 'Line one\n\nLine two', after: 'Better line' });
+});
+
+test('every voice gets a group, unknown ones go to "more"', async () => {
+  const { groupOf, GROUPS } = await import('../scripts/lib.mjs');
+  assert.equal(groupOf('tech-newsletter-brief'), 'news');
+  assert.equal(groupOf('brand-new-voice'), 'more');
+  const slugs = GROUPS.flatMap(g => g.slugs);
+  assert.equal(new Set(slugs).size, slugs.length, 'no voice is in two groups');
+});
+
+test('renderData lists ready voices with text, before/after and the full file', async () => {
+  const { renderData } = await import('../scripts/lib.mjs');
+  const text = file();
+  const d = JSON.parse(renderData([{ ...parseVoice(text), text }, { ...parseVoice(file({ slug: 'x', status: 'draft' })), text: '' }]));
+  assert.equal(d.voices.length, 1);
+  const v = d.voices[0];
+  assert.equal(v.slug, 'tech-newsletter-brief');
+  assert.equal(v.group, 'news');
+  assert.equal(v.before, 'old');
+  assert.equal(v.after, 'new');
+  assert.equal(v.file, text);
+  assert.deepEqual(v.use_for, ['newsletter', 'email']);
+  assert.ok(Array.isArray(d.groups) && d.groups.some(g => g.id === 'news'));
+});

@@ -16,6 +16,7 @@ You are building a public collection of `VOICE.md` files for AI Fire. Work throu
 - `voices/<slug>/VOICE.md`: one folder per voice.
 - `skills/voice-md/`: the skill that writes a VOICE.md from someone's own writing.
 - `scripts/lib.mjs`, `scripts/build-readme.mjs`, `tests/`: the checker and the README builder. `npm test` and `npm run build` must pass before every commit.
+- `docs/index.html`: the public search page at https://aifiredotco.github.io/awesome-voice-md/. It reads `docs/voices.json`, which `npm run build` writes. When you add a voice, also add its slug to the right group in `GROUPS` in `scripts/lib.mjs`, or it shows under "More".
 - `README.md`: public. Only the block between `<!-- VOICES:START -->` and `<!-- VOICES:END -->` is generated; edit the rest only when a step below says so.
 
 ## The plan

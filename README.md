@@ -2,6 +2,8 @@
 
 **Give your AI agent a writing voice, not just a task.** Copy a `VOICE.md` into your project, tell Claude Code, Codex, Cursor or any agent to follow it, and every draft comes out in the same voice: the same sentence length, the same words, the same structure, and none of the words that make text sound AI-written.
 
+**[Browse all voices, see each before and after, and copy one in a click →](https://aifiredotco.github.io/awesome-voice-md/)**
+
 <p align="center"><img src="assets/before-after.png" width="860" alt="The same LinkedIn post twice. Left, a typical AI draft full of hype words and no numbers. Right, the same facts written with the Founder LinkedIn VOICE.md: it opens with a price change from $19 to $29 and 112 of 340 customers lost, then says what happened, one lesson and one question."></p>
 
 > **Status.** The format, the voice-md skill and 50 voices are here: 46 in English and 4 in Vietnamese. Watch or star the repo to get updates.

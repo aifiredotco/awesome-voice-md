@@ -79,3 +79,46 @@ export function splice(readme, block, name = 'VOICES') {
   if (a < 0 || b < a) throw new Error(`README.md is missing the ${start} / ${end} markers`);
   return readme.slice(0, a + start.length) + '\n' + block + '\n' + readme.slice(b);
 }
+
+// Groups used by the search page (docs/index.html). A voice not listed here shows under "More".
+export const GROUPS = [
+  { id: 'email', title: 'Emails & messages', slugs: ['honest-sales-email', 'b2b-outreach-email', 'welcome-email', 'fundraising-email', 'meeting-recap-email', 'webinar-invite', 'testimonial-request-email', 'cover-letter', 'sms-marketing-text', 'vi-sales-email'] },
+  { id: 'social', title: 'Social posts', slugs: ['founder-linkedin', 'x-explainer-thread', 'instagram-caption', 'reddit-post', 'vi-fanpage-ai-news'] },
+  { id: 'video', title: 'Video & podcast', slugs: ['youtube-short-script', 'youtube-long-script', 'vi-short-video-script', 'podcast-show-notes', 'sponsor-message'] },
+  { id: 'news', title: 'Newsletters & news', slugs: ['tech-newsletter-brief', 'newsletter-essay', 'vi-tech-newsletter', 'product-launch-post', 'press-release', 'event-recap-post'] },
+  { id: 'web', title: 'Websites & product pages', slugs: ['saas-landing-page', 'ecommerce-product-description', 'app-store-description', 'about-page', 'faq-page', 'ux-microcopy', 'real-estate-listing', 'book-blurb', 'case-study'] },
+  { id: 'articles', title: 'Articles & docs', slugs: ['how-to-blog-post', 'comparison-post', 'product-review-article', 'plain-help-docs', 'changelog', 'course-lesson'] },
+  { id: 'work', title: 'Work & customers', slugs: ['internal-team-update', 'investor-update', 'pitch-deck-copy', 'job-post', 'incident-notice', 'community-guidelines', 'customer-support-reply', 'review-reply', 'talk-proposal'] },
+];
+
+export function groupOf(slug) {
+  return GROUPS.find(g => g.slugs.includes(slug))?.id ?? 'more';
+}
+
+const unquote = s => s.trim().split('\n').map(l => l.replace(/^>\s?/, '')).join('\n').trim();
+
+export function splitBeforeAfter(section) {
+  const m = section.match(/\*\*Before\*\*([\s\S]*?)\*\*After\*\*([\s\S]*)$/);
+  if (!m) return { before: '', after: '' };
+  return { before: unquote(m[1]), after: unquote(m[2]) };
+}
+
+// Data for the search page. Each item carries the whole file so the page can copy and download it.
+export function renderData(voices) {
+  const ready = voices.filter(v => v.meta.status === 'ready').sort((a, b) => a.meta.name.localeCompare(b.meta.name));
+  const used = new Set(ready.map(v => groupOf(v.meta.slug)));
+  const groups = [...GROUPS, { id: 'more', title: 'More' }].filter(g => used.has(g.id)).map(({ id, title }) => ({ id, title }));
+  return JSON.stringify({
+    groups,
+    voices: ready.map(v => ({
+      slug: v.meta.slug,
+      name: v.meta.name,
+      language: v.meta.language,
+      use_for: v.meta.use_for,
+      summary: v.meta.summary,
+      group: groupOf(v.meta.slug),
+      ...splitBeforeAfter(v.beforeAfter),
+      file: v.text,
+    })),
+  }, null, 1) + '\n';
+}
