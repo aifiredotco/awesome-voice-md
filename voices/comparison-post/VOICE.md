@@ -131,23 +131,83 @@ What was not tested.]
 > > **Quick pick**
 > > Choose **Tarnwick** if you connect 3 or more calendars.
 > > Choose **Brindlewick** if you use one calendar and want to save $180 a year.
+> > Skip both if you have one calendar and 3 or fewer event types, and use the free Tarnwick plan.
+>
+> ## Side by side
 >
 > | | Tarnwick | Brindlewick |
 > |---|---|---|
 > | Price (checked December 4, 2026) | $12 per user per month (Pro) | $9 per user per month (Plus) |
-> | Cost for 5 users, 1 year | $720 | $540 |
-> | Calendars you can connect | 6 | 2 |
+> | Cost for 5 users, 1 year (Pro and Plus, checked December 4, 2026) | $720 | $540 |
+> | Free plan (checked December 4, 2026) | 1 calendar, 3 event types | 1 calendar, 5 event types |
+> | Calendars you can connect (paid plan) | 6 | 2 |
 > | Setup time (measured) | 6 minutes | 22 minutes |
 > | Double-bookings in 10 test bookings | 0 | 1 |
+> | Mobile week view load (average of 5 loads) | 4.1 seconds | 1.8 seconds |
 >
-> **Falls short (Brindlewick):** On December 2, 2026 we booked 10 test slots across two overlapping calendars. One slot was booked twice. Tarnwick booked all 10 cleanly.
+> ## Tarnwick: the safer pick for 3 or more calendars
+>
+> **Does well:** On December 2, 2026, Tarnwick Pro booked all 10 test slots across two overlapping calendars with 0 double-bookings.
+> **Falls short:** On December 3, 2026, the Tarnwick app took 4.1 seconds to load the week view, averaged over 5 loads. Brindlewick averaged 1.8 seconds on the same phone.
+> **Fits:** A service team of 5 that connects 3 to 6 calendars and can pay $720 a year.
+>
+> ## Brindlewick: the cheaper pick for one calendar
+>
+> **Does well:** Brindlewick Plus costs $540 a year for 5 users, which is $180 less than Tarnwick Pro.
+> **Falls short:** On December 2, 2026, we booked 10 test slots across two overlapping calendars, and Brindlewick booked one slot twice. Setup also took 22 minutes, against 6 for Tarnwick.
+> **Fits:** A service team of 5 with one calendar that wants to pay $540 a year instead of $720.
+>
+> ## What we tested and how
+>
+> We tested both tools with one team of 5 people at a service business. The business books on-site visits and phone consults. Everyone connected a work calendar, and 2 people also added a personal calendar. We used the paid plans, Tarnwick Pro and Brindlewick Plus, and we paid for both ourselves.
+>
+> The team has 3 field technicians, 1 office manager and 1 owner. It takes about 40 bookings a week, mostly 60-minute visits. Two technicians keep a second calendar for family events, which is why overlap matters here. We chose this mix because it matches the 5-person team in the title.
+>
+> We timed setup on December 1, 2026, a Tuesday, with a new account and a stopwatch. The clock stopped when a guest could book a live slot. Tarnwick took 6 minutes. Brindlewick took 22 minutes, and 15 of them went to its calendar permission screens.
+>
+> Setup meant the same 4 steps on both tools. We created the account, connected calendars, defined 3 event types, and published the booking link. Tarnwick asked for each calendar once. Brindlewick asked for a separate permission on each calendar, and again when we added a second user.
+>
+> We ran setup once per tool, so the 16-minute gap is one run, not an average. A second run would be faster on both tools. We expect the order to hold, but we did not check.
+>
+> On the same day we tested the calendar cap. Tarnwick Pro accepted 6 calendars and refused a 7th. Brindlewick Plus accepted 2 calendars and refused a 3rd. Each refusal came on the first attempt.
+>
+> We ran the booking test on December 2, 2026, a Wednesday. Each tool had two calendars with overlapping busy blocks. We booked 10 slots per tool, 20 in total, from guest links.
+>
+> A double-booking means two guests held the same time on one calendar. We checked each calendar by hand after the 10 bookings. A slot counted as clean only if each guest and each calendar showed exactly one booking.
+>
+> Tarnwick booked all 10 slots cleanly, with 0 double-bookings. Brindlewick booked one slot twice, so it failed 1 of 10 times. We ran this test once, so 10 slots cannot give a reliable failure rate.
+>
+> A double-booking costs this team real money, because one guest is turned away and a technician loses a 60-minute visit. At 1 in 10, a team whose 40 weekly bookings all hit overlaps would see 4 conflicts a week. Most bookings will not hit an overlap, so the real count is lower. We did not measure how many of this team's bookings do.
+>
+> On December 3, 2026, a Thursday, we loaded the week view 5 times per tool on one phone. The phone stayed on the same Wi-Fi network, and we cleared the app cache before each load. Tarnwick averaged 4.1 seconds. Brindlewick averaged 1.8 seconds.
+>
+> The phone was a mid-range model with 4 GB of memory, on a Wi-Fi link that measured 90 Mbps. On the same day we moved 10 booked slots to a new time on each tool, using the guest link. Both tools updated every calendar on the first try, 10 of 10, and sent the new confirmation email within 1 minute each time. This test did not separate the two tools, so it is not in the table.
+>
+> We checked prices on December 4, 2026, a Friday, on the [Tarnwick pricing page](https://example.com/tarnwick/pricing) and the [Brindlewick pricing page](https://example.com/brindlewick/pricing). Tarnwick Pro lists $12 per user per month. Brindlewick Plus lists $9 per user per month. For 5 users over 12 months at the monthly rate, that is $720 and $540, a gap of $180.
+>
+> Brindlewick Plus costs $45 a month for 5 users, and Tarnwick Pro costs $60. The $15 monthly gap is 25% of the Tarnwick price. A 6th user raises the gap to $18 a month, or $216 a year.
+>
+> We also timed the guest side during the 10 bookings on December 2, 2026. The median guest took 38 seconds on Tarnwick and 41 seconds on Brindlewick. A 3-second gap is too small to matter, so it is not in the table.
+>
+> We read the free plan limits on the same date. Tarnwick Free caps you at 1 calendar and 3 event types. Brindlewick Free caps you at 1 calendar and 5 event types. We ran no bookings on either free plan.
+>
+> A coach with 4 services must pay on Tarnwick, because its free plan caps event types at 3. The same coach can stay on the Brindlewick free plan, which caps them at 5. Both free plans connect only 1 calendar, so a second calendar means paying either way.
+>
+> Team size changes the price gap. A 10-person team pays $1,440 a year on Tarnwick Pro and $1,080 on Brindlewick Plus, a gap of $360. The gap grows with each added user. The 6-calendar cap and the double-booking result do not change with team size.
+>
+> To repeat our booking test, connect two calendars and block the same 30 minutes on both. Book that slot 10 times from guest links. Count a failure when either calendar shows 2 bookings in the block. It takes about 20 minutes per tool.
+>
+> We did not test payments, video links, round-robin routing, or either support desk. We did not test annual billing, which may lower both prices. Results come from one team, one phone and one week, so your numbers may differ.
 >
 > ## Disclosure
-> No relationship with either company. We paid for both plans ourselves.
+>
+> No relationship with either company. We paid for both plans ourselves, and the pricing links carry no affiliate code.
 >
 > ## Verdict
-> - **Teams with 3 or more calendars:** Tarnwick, because it connects 6 and booked 0 conflicts in 10 tests.
-> - **Teams with one calendar:** Brindlewick, because it costs $180 less per year for 5 users, a 25% saving.
+>
+> - Teams with 3 or more calendars: pick **Tarnwick**, because it connects 6 and booked 0 conflicts in 10 tests.
+> - Teams with one calendar: pick **Brindlewick**, because it costs $180 less per year for 5 users, a 25% saving.
+> - Teams with one calendar and 3 or fewer event types: pick neither, because the Tarnwick free plan covers that for $0.
 
 ## 7. Prompts for your agent
 
