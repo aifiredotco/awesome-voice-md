@@ -35,6 +35,7 @@ summary: Short, numbers-first news items for busy readers.  # one line
 - Before and after use the same facts, so only the voice changes. Products, people and numbers are invented.
 - No voice imitates a real person or a named company. Describe the style instead.
 - Keep a file under about 250 lines. An agent should be able to read it on every request.
+- `language: en` means US English: US spelling, dates like "January 14, 2027", prices in $.
 - A Vietnamese voice is written in Vietnamese, headings included in English so the checker can find them.
 
 ## Using it in a project

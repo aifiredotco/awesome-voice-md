@@ -6,7 +6,7 @@ You are building a public collection of `VOICE.md` files for AI Fire. Work throu
 
 - `VoltAgent/awesome-design-md` (a collection of DESIGN.md files that make agents build UI in a given style) reached about 142,000 stars in 8 months. People want one file they can drop into a project to make AI output look right.
 - The same need exists for writing, and it is bigger for AI Fire's readers (newsletter writers, marketers, creators). Tools that remove AI tells from finished text are very popular (`blader/humanizer` has about 82,000 stars), but no good collection tells an agent which voice to write in. The biggest VOICE.md repos have under 10 stars.
-- So: be the best place to get a ready-made VOICE.md, in English and Vietnamese, plus a skill that makes one from your own writing. The repo leads readers to AI Fire's newsletter and product.aifire.co.
+- The readers are mostly in the US, UK, Canada and Australia. So: be the best place to get a ready-made VOICE.md in English, plus a skill that makes one from your own writing. The repo leads readers to AI Fire's newsletter and product.aifire.co.
 
 ## Files
 
@@ -20,7 +20,7 @@ You are building a public collection of `VOICE.md` files for AI Fire. Work throu
 
 ## The plan
 
-### Step 1: the first 12 voices
+### Step 1: the first 12 voices (done)
 
 Write these, one commit per voice (`Add voice: <name>`). Set `status: ready` only when the voice is finished.
 
@@ -59,11 +59,11 @@ Build `skills/voice-md/SKILL.md` (Claude Code skill format, with `name` and `des
 - Include `skills/voice-md/README.md` with install steps for Claude Code (copy the folder to `.claude/skills/` or `~/.claude/skills/`) and one example run.
 - Update the "Make a VOICE.md from your own writing" section of README.md to point at the skill once it works.
 
-Test the skill on the four Vietnamese voices you wrote: give it the After passages as "your writing" and check that the file it makes passes `npm run build`.
+Test the skill on four English voices (`founder-linkedin`, `honest-sales-email`, `product-launch-post`, `x-explainer-thread`): give it the After passages as "your writing" and check that the file it makes passes `npm run build`.
 
 ### Step 3: grow to 50 voices
 
-Keep adding voices until there are 50 ready ones, about half English and half Vietnamese. Good areas: podcast show notes, course lesson, internal update to a team, customer support reply, changelog, case study, job post, community post (Facebook group, Reddit), YouTube long-form script, webinar invite, ecommerce product description, review reply. Check the list first so no two voices overlap; if two would sound almost the same, write one.
+Keep adding voices until there are 50 ready ones. Every new voice is in English. The 4 Vietnamese voices from Step 1 stay as they are; do not add more. Good areas: B2B cold email, podcast show notes, course lesson, internal update to a team, customer support reply, changelog, case study, job post, Reddit post, YouTube long-form script, webinar invite, Amazon or Shopify product description, App Store description, review reply, Substack essay. Check the list first so no two voices overlap; if two would sound almost the same, write one.
 
 After every 10 new voices, re-read the README top to bottom and fix anything that is no longer true (for example the "Work in progress" note).
 
@@ -76,6 +76,7 @@ After every 10 new voices, re-read the README top to bottom and fix anything tha
 - **No two voices with the same skeleton.** Each section 4 skeleton must fit its format.
 - Keep each file under about 250 lines.
 - Plain English in all repo text. No hype in the README either.
+- English voices use US English: US spelling (color, canceled, gray), dates like "January 14, 2027", prices in $, distances in feet and miles.
 
 ## Never
 
