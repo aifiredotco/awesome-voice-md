@@ -30,7 +30,7 @@ The reader is someone who might use the product and has seen forty launch posts 
 
 ## 3. Words
 
-Use the words a customer uses for the task: "import", "export", "invoice", "share", "free", "per month". Write prices with the currency and the period ("$12 per month, billed monthly"). Write dates in full ("14 January 2027").
+Use the words a customer uses for the task: "import", "export", "invoice", "share", "free", "per month". Write prices with the currency and the period ("$12 per month, billed monthly"). Write dates in full ("January 14, 2027").
 
 Never use:
 
@@ -89,7 +89,7 @@ Doesn't do [main limit] yet. [Link]
 
 | Do | Don't |
 |---|---|
-| Put price and date in the first paragraph: "$12 per month, from 14 January 2027" | Save the price for the end or say "affordable pricing" |
+| Put price and date in the first paragraph: "$12 per month, from January 14, 2027" | Save the price for the end or say "affordable pricing" |
 | Name three tasks: "Import a bank CSV, tag 200 rows, export for your accountant" | List adjectives: "fast, flexible, powerful" |
 | State a limit as a fact: "It does not read PDF statements yet" | Write "we're working hard on more features" |
 | Give a planned date or say "no date yet" for each limit | Promise "coming soon" with no date |
@@ -108,7 +108,7 @@ Doesn't do [main limit] yet. [Link]
 
 > # Tallybook is out: bookkeeping for freelancers in one app
 >
-> Tallybook is a bookkeeping app for freelancers who send fewer than 50 invoices a month. It costs $12 per month and is available from 14 January 2027. It replaces the spreadsheet most freelancers keep for income and expenses.
+> Tallybook is a bookkeeping app for freelancers who send fewer than 50 invoices a month. It costs $12 per month and is available from January 14, 2027. It replaces the spreadsheet most freelancers keep for income and expenses.
 >
 > ## What you can do with it
 >
@@ -128,7 +128,7 @@ Doesn't do [main limit] yet. [Link]
 > Thanks to Mara Ovelle, Dennis Kwarteng and Priya Lindqvist, who used early builds and sent 40 bug reports between them.
 >
 > ---
-> Social version: Tallybook is out. It handles invoices and expenses for freelancers. $12 per month, from 14 January 2027. Doesn't read PDF statements yet. tallybook.example
+> Social version: Tallybook is out. It handles invoices and expenses for freelancers. $12 per month, from January 14, 2027. Doesn't read PDF statements yet. tallybook.example
 
 ## 7. Prompts for your agent
 

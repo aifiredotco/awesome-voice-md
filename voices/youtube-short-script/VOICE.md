@@ -33,7 +33,7 @@ The viewer is watching on a phone, often with the sound low, and decides in abou
 
 Use short spoken words: "use", "set", "tap", "cost", "save", "try". Say numbers as people say them ("about twenty bucks", "two minutes"), and write them as digits in on-screen text.
 
-Name the object on screen the moment it appears: "this toggle", "the grey button".
+Name the object on screen the moment it appears: "this toggle", "the gray button".
 
 Never use:
 
@@ -97,7 +97,7 @@ WORD COUNT: [spoken total] / [target]
 | Match the word count to the length: 110 words for 45 seconds | Write 200 words and ask the editor to speed it up |
 | Give on-screen text 2 to 6 words that add the key fact | Print the spoken line again as a caption |
 | End on one ask of 12 words or fewer | Ask for a like, a follow, a comment and a share together |
-| Say what the viewer sees: "tap the grey plus" | Say "just do it" without showing where |
+| Say what the viewer sees: "tap the gray plus" | Say "just do it" without showing where |
 | Use exactly three beats | Add a fourth beat because there is time left |
 
 ## 6. Before and after
@@ -122,9 +122,9 @@ WORD COUNT: [spoken total] / [target]
 > VISUAL: Bin with packaged food on top
 >
 > 15-30s BEAT 2: the method
-> SPOKEN: Pantrio is a free app. You scan the receipt once. It lists what you bought and tells you what to eat first. Tap the grey plus to add loose items like fruit. It sends one reminder a day, at 5pm.
+> SPOKEN: Pantrio is a free app. You scan the receipt once. It lists what you bought and tells you what to eat first. Tap the gray plus to add loose items like fruit. It sends one reminder a day, at 5pm.
 > ON-SCREEN: Scan receipt. Eat first list.
-> VISUAL: Screen recording, receipt scan, then the grey plus
+> VISUAL: Screen recording, receipt scan, then the gray plus
 >
 > 30-40s BEAT 3: the result
 > SPOKEN: That was 38 homes, over six weeks. The average home saved $23 a month. That is about $276 a year.

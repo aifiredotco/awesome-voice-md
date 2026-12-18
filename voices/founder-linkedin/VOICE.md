@@ -32,7 +32,7 @@ The reader is a founder, operator or hiring manager scrolling LinkedIn between m
 
 ## 3. Words
 
-Use plain words about money and work: "cost", "lost", "paid", "cancelled", "hired", "shipped", "fixed".
+Use plain words about money and work: "cost", "lost", "paid", "canceled", "hired", "shipped", "fixed".
 
 Name the unit every time: "$29 a month", "112 of 340 customers", "9 days".
 
@@ -109,9 +109,9 @@ Every post follows the same skeleton:
 >
 > I run Tallybird, an invoicing tool for freelancers. In March I changed the price on a Tuesday and told no one. Customers saw the new amount on their card statement.
 >
-> Within 30 days, 112 had cancelled. That is 33% of the base. Three of them wrote to say they would have stayed at $24 if I had asked.
+> Within 30 days, 112 had canceled. That is 33% of the base. Three of them wrote to say they would have stayed at $24 if I had asked.
 >
-> Two weeks later I emailed every cancelled customer and offered the old $19 price for a year. 58 came back.
+> Two weeks later I emailed every canceled customer and offered the old $19 price for a year. 58 came back.
 >
 > Existing customers need 30 days' notice and the option to keep their old price.
 >

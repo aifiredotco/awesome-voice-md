@@ -98,7 +98,7 @@ Next step: [one action, with a time estimate or a place to start].
 
 > 🧵 Most people don't know why their Wi-Fi gets so slow at night! Buckle up, because this thread will completely change how you think about your home network 👇
 >
-> It's worth noting that, at the end of the day, your router isn't the problem. In today's connected world, a massive landscape of neighbours is competing for the same radio channels, and it's truly a game-changer to understand this!
+> It's worth noting that, at the end of the day, your router isn't the problem. In today's connected world, a massive landscape of neighbors is competing for the same radio channels, and it's truly a game-changer to understand this!
 >
 > The secret? Switch to 5 GHz and unlock seamless speeds. Follow for more tips and retweet if this helped!
 
@@ -108,9 +108,9 @@ Next step: [one action, with a time estimate or a place to start].
 >
 > 2/ Wi-Fi uses shared radio channels. Many routers ship set to channel 6 on the 2.4 GHz band. In an apartment block, 10 routers on channel 6 take turns to talk, like 10 people on one phone line.
 >
-> 3/ At 8am most neighbours are asleep, so the channel is quiet. At 8pm they stream video, and your router waits for its turn. The wait is the slowdown. Your plan speed has not changed.
+> 3/ At 8am most neighbors are asleep, so the channel is quiet. At 8pm they stream video, and your router waits for its turn. The wait is the slowdown. Your plan speed has not changed.
 >
-> 4/ The 5 GHz band has more channels, and they overlap less, so fewer routers share each one. The trade-off: 5 GHz passes through fewer walls. It works best within 10 metres of the router.
+> 4/ The 5 GHz band has more channels, and they overlap less, so fewer routers share each one. The trade-off: 5 GHz passes through fewer walls. It works best within about 30 feet of the router.
 >
 > 5/ To check, open a Wi-Fi scanner app on your phone and count the networks on your channel. More than 4 means a crowded channel.
 >
