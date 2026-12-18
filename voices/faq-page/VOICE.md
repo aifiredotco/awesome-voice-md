@@ -102,6 +102,34 @@ Build the page in this order. Each block appears once.
 >
 > For people who back up photos with Oddlark, or are thinking about it. Last updated December 11, 2026.
 >
+> ## Buying
+>
+> ### Is there a free trial?
+> Yes, every new account gets a 14-day trial. You do not need a card to start. Photos you upload stay on your account if you pick a plan by day 14.
+> [Start a trial](#)
+>
+> ### How much does Oddlark cost?
+> Oddlark costs $8 a month or $80 a year. The annual plan is $16 less than 12 monthly payments. Both plans include the same storage.
+> [See the plans](#)
+>
+> ### Which devices can I use?
+> Oddlark runs on phones, tablets and web browsers. You can sign in on up to 5 devices at once. Photos sync whenever a device is online.
+> [See supported devices](#)
+>
+> ## Using
+>
+> ### Can I back up videos?
+> Yes, videos up to 2 GB each. Files over 2 GB are skipped. The app lists every skipped file so you can trim it.
+> [Read the file limits](#)
+>
+> ### Can I share an album with family?
+> Yes, with up to 5 people per album. Each person needs their own Oddlark account to view it. Shared photos count toward your storage, not theirs.
+> [Learn about shared albums](#)
+>
+> ### Does it back up when I am offline?
+> No. Backups start when your device is online. Mobile data is off for backups until you turn it on in Settings.
+> [Change backup settings](#)
+>
 > ## Billing
 >
 > ### Can I get a refund?
@@ -111,6 +139,14 @@ Build the page in this order. Each block appears once.
 > ### Will the price go up?
 > It can. We email you at least 60 days before any increase, and the new price starts at your next renewal after that. The annual plan is $80 a year, which is $16 less than 12 monthly payments.
 > [See the pricing history](#)
+>
+> ### Can I switch from monthly to annual?
+> Yes, at any time from Account, then Plan. You pay $80 on the day you switch. Your next monthly charge is canceled.
+> [Open your plan page](#)
+>
+> ### Do you send invoices?
+> Yes, we email an invoice after every payment. You can download past invoices from Account, then Billing.
+> [Open your invoices](#)
 >
 > ## Canceling and your data
 >
@@ -122,8 +158,17 @@ Build the page in this order. Each block appears once.
 > We keep them for 30 days, then delete them for good. You can download everything as a ZIP file at any time during those 30 days. After day 30 we cannot recover them.
 > [Export your photos](#)
 >
+> ### Can I restart after canceling?
+> Yes, within 30 days all your photos are still there. After day 30 you start with an empty account.
+> [Restart your plan](#)
+>
+> ### How do I delete my account and data?
+> Open Account, then Delete account. We delete your photos and account details right away. We cannot recover them afterward.
+> [Read the data deletion policy](#)
+>
 > ## Still have a question?
 > Write to help@oddlark.example. We reply within 1 business day.
+
 
 ## 7. Prompts for your agent
 
