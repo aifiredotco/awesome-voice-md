@@ -32,7 +32,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 ## Voices
 
 <!-- VOICES:START -->
-**9 voices** ready to use.
+**10 voices** ready to use.
 
 ### English
 
@@ -51,6 +51,7 @@ No install, no API key. It works in any chat too: paste the file, then your requ
 
 | Voice | Use it for | What it sounds like |
 |---|---|---|
+| [Bài fanpage tin AI](voices/vi-fanpage-ai-news/VOICE.md) | bài Facebook, fanpage, tin AI | Bài Facebook ngắn về một tin AI, tiêu đề có số liệu, kết bằng câu hỏi hoặc việc làm được ngay. |
 | [Bản tin công nghệ](voices/vi-tech-newsletter/VOICE.md) | bản tin email, điểm tin công nghệ, email digest | Bản tin email ngắn, nhiều số liệu, đọc nhanh trên điện thoại, mỗi tin có việc nên làm tiếp. |
 <!-- VOICES:END -->
 
